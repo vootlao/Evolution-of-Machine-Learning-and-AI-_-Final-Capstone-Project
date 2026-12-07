@@ -5,10 +5,19 @@ A conventional Artificial Neural Network (ANN), trained using synthetically gene
 The project considers a café owner who needs to estimate when a hot drink will reach a desired temperature. Model performance is assessed using prediction errors, inference time, model size and tests outside the training range.
 The findings will help establish whether physics-informed learning offers a practical advantage for this simple temperature-prediction problem.
 
+## Question
+How does coffee temperature change over 60 minutes in a room at 22°C, and can a physics-informed neural network approximate this process without measured training data?
 
+## Law
+Newton’s law: dT/dt = -k(T - Ta). The analytical solution is T(t) = Ta + (T0 - Ta) exp(-kt). Assumed parameters: k = 0.05 min⁻¹, Ta = 22°C, T0 = 85°C. These are simulation assumptions, not measured values.
 
+## How to run
+Open the capstone notebooks in Google Colab. In Step 4 run Step 0, Part A, Part 1 (class example), then Part 2 (coffee cooling). Skip Parts 3 and 4. Keep the provided random seed. Dependencies include JAX, NumPy, SciPy, Matplotlib and scikit-learn.
 
-Capstone_step4 :
+## Results
+At 30 minutes the analytical reference is 36.06°C. The success tolerance is 0.5°C. The earlier model result was 36.05°C. The model was trained using the differential equation, not measured temperatures.
+
+## Capstone_step4 :
 | Check | Result |
 |---|---|
 | New points | Biggest error 0.0334 at the checking points, 0.0336 at 1,000 new points |
