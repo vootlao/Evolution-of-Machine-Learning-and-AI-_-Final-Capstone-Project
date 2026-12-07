@@ -9,11 +9,10 @@ The findings will help establish whether physics-informed learning offers a prac
 
 
 Capstone_step4 :
-
+## Table 2 · Checks
 | Check | Result |
-|---|---|
-| New points | Biggest error 0.00488 at the checking points, 0.00488 at 1,000 new points |
-| Must always be true | Holds at 100.0% of 2,000 moments |
-| 20% wrong-law test | The answer moves by 0.534; the model's own score did not warn us |
+| New points | 0.0334 at the checking points, 0.0336 at 1,000 new points |
+| Must always be true | holds at 100.0% of 2,000 moments |
+| a changed by 20% | the answer moves by 3.66; the model's own score did not warn us |
 
-**What the law leaves out:** temperature, the kind of flour, and how often the starter is fed.
+**What the law leaves out:** the shape of the hole, and the temperature of the water.
